@@ -1,0 +1,14 @@
+/* src/index.css */
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  height: 100vh; /* שימוש ב-vh ליציבות */
+  width: 100vw;
+  overflow: hidden;
+  font-family: 'Roboto', sans-serif;
+  background-color: #f6f8fc;
+}
+
+iframe {
+  display: block; /* מונע רווחים מיותרים מתחת ל-iframe */
+}
